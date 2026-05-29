@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sacramento&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-cursive: "Sacramento", cursive;
+  --font-handwritten: "Dancing Script", cursive;
+}
+
+/* Custom glow and glass effects */
+.glossy-pink {
+  background: rgba(255, 182, 193, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(244, 63, 94, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(244, 63, 94, 0.15),
+              inset 0 0 12px rgba(255, 182, 193, 0.05);
+}
+
+.glow-pink-sm {
+  filter: drop-shadow(0 0 8px rgba(244, 63, 94, 0.35));
+}
+
+.glow-pink-lg {
+  filter: drop-shadow(0 0 24px rgba(244, 63, 94, 0.6));
+}
+
+/* Elegant scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 10, 12, 0.95);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 63, 94, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 63, 94, 0.5);
+}
+
