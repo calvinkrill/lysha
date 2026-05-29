@@ -188,6 +188,21 @@ export default function App() {
                   </div>
                 </div>
 
+                {/* Photo of Lysha */}
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.8, delay: 0.2 }}
+                  className="relative w-32 h-40 mx-auto rounded-2xl overflow-hidden border-2 border-pink-500/40 shadow-[0_10px_30px_rgba(244,63,94,0.3)]"
+                >
+                  <img
+                    src="https://cdn.builder.io/api/v1/image/assets%2F23368e21ff6f469fbe3b6cd7a12f765a%2Fb942109c29074e878fba42908c54e5d9?format=webp&width=800&height=1200"
+                    alt="Lysha"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-rose-500/10" />
+                </motion.div>
+
                 {/* Main Heading to Lysha */}
                 <div className="space-y-1">
                   <h1 className="font-cursive text-pink-200 text-5xl md:text-6xl glow-pink-sm tracking-wide">
